@@ -7,5 +7,8 @@ A modern custom cursor effect built using HTML, CSS, and JavaScript.
 - Smooth lag animation
 - Clean UI
 
+## Live Demo
+https://aseya1122.github.io/smooth-cursor-animation/
+
 ## Author
 Asia Nadeem
